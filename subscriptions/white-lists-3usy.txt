@@ -1,3 +1,4 @@
+#profile-title: base64:8J+Ps++4j9CR0LXQu9GL0LUg0YHQv9C40YHQutC4INC+0YIgM3VzefCfqbYKMzYg0YHQtdGA0LLQtdGA0L7QsiDigKIgVkxFU1MgKyBIeXN0ZXJpYTI=
 # Yama Personal — KIZYAK (31 entries) + selected iGareck (5 entries)
 # KIZYAK source: https://raw.githubusercontent.com/Maskkost93/kizyak-vpn-4.0/refs/heads/main/kizyakbeta8.txt
 # iGareck: only the five configurations explicitly supplied by the user
